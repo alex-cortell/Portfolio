@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Retrato de Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=4">
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=5">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,12 +68,13 @@
   }
 }
   </script>
+  <script src="assets/js/portfolio.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Saltar al contenido</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#top" aria-label="Alex Cortell"><span aria-hidden="true">A</span><span aria-hidden="true">C</span></a>
+      <a class="brand" href="#top" aria-label="AC Alex Cortell"><span aria-hidden="true">AC</span></a>
       <nav class="nav" aria-label="Principal">
         <a href="#work">Proyectos</a>
         <a href="#languages">Lenguajes</a>
@@ -85,16 +86,17 @@
         <a href="en/" hreflang="en" lang="en" aria-label="EN English">EN</a>
       </nav>
     </div>
+    <div class="reading-progress" aria-hidden="true"></div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="wrap hero" aria-labelledby="name">
       <div class="hero-name">
         <p class="kicker location">Valencia, España</p>
         <h1 id="name">Alex <span>Cortell</span></h1>
       </div>
       <div class="hero-details">
-        <p class="role">Desarrollo web y sistemas informáticos</p>
+        <p class="role">Desarrollo aplicaciones web y trabajo con redes y servicios informáticos.</p>
         <div class="actions">
           <a class="action" href="#work">Ver proyectos <span aria-hidden="true">↓</span></a>
           <a class="action" href="documents/alexcv.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
@@ -150,8 +152,8 @@
             <div class="project-links"><a href="https://github.com/alex-cortell/Construcciones-nova-Flask">Código en GitHub <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure class="project-shot">
-            <img src="assets/images/nova.webp" width="1100" height="620" alt="Portada de Construcciones Nova en el navegador" loading="lazy" decoding="async">
-            <figcaption>Portada de la aplicación Flask</figcaption>
+            <a class="capture" href="assets/images/nova.webp" aria-label="Ampliar captura de Construcciones Nova"><img src="assets/images/nova.webp" width="1100" height="620" alt="Portada de Construcciones Nova en el navegador" loading="lazy" decoding="async"></a>
+            <figcaption>Portada de la aplicación Flask · Abrir captura ↗</figcaption>
           </figure>
         </article>
 
@@ -165,8 +167,8 @@
             <div class="project-links"><a href="https://github.com/alex-cortell/deadzone-last-stand">Repositorio privado <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure class="project-shot">
-            <img src="assets/images/deadzone.webp" width="1100" height="619" alt="The Bastion, el hangar del lobby de Deadzone: Last Stand" loading="lazy" decoding="async">
-            <figcaption>Captura del lobby The Bastion</figcaption>
+            <a class="capture" href="assets/images/deadzone.webp" aria-label="Ampliar captura de Deadzone: Last Stand"><img src="assets/images/deadzone.webp" width="1100" height="619" alt="The Bastion, el hangar del lobby de Deadzone: Last Stand" loading="lazy" decoding="async"></a>
+            <figcaption>Lobby The Bastion · Abrir captura ↗</figcaption>
           </figure>
         </article>
       </div>
