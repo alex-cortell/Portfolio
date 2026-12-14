@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Portrait of Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/portfolio.css?v=11">
+  <link rel="stylesheet" href="../assets/css/portfolio.css?v=12">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,7 +68,7 @@
   }
 }
   </script>
-  <script src="../assets/js/portfolio.js?v=9" defer></script>
+  <script src="../assets/js/portfolio.js?v=10" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -280,12 +280,26 @@
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <h2 id="contact-title">Contact</h2>
-        <p>Email me if you’re looking for someone to work on a web development, networking or IT systems project.</p>
-        <div class="actions">
-          <a class="action" href="mailto:alexcortell45@gmail.com">alexcortell45@gmail.com <span aria-hidden="true">↗</span></a>
-          <a class="action" href="https://github.com/alex-cortell">GitHub <span aria-hidden="true">↗</span></a>
+      <div class="wrap contact-layout">
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p class="contact-intro">For job opportunities or collaborations in web development, networking or IT systems, email me and tell me what you’re working on.</p>
+        </div>
+        <div class="contact-directory">
+          <div class="contact-email">
+            <a class="contact-link" href="mailto:alexcortell45@gmail.com">
+              <span class="kicker">Send an email</span>
+              <span>alexcortell45@gmail.com</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="copy-email" hidden data-copy-email data-success="Email copied" data-failure="Could not copy. You can select the address.">Copy email</button>
+          </div>
+          <a class="contact-link" href="https://github.com/alex-cortell">
+            <span class="kicker">View GitHub profile</span>
+            <span>@alex-cortell</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <p class="copy-status" role="status"></p>
         </div>
       </div>
     </section>

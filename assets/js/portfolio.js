@@ -178,3 +178,19 @@ document.documentElement.addEventListener('pointerleave', hidePointer);
 window.addEventListener('blur', hidePointer);
 window.addEventListener('scroll', clearInteraction, { passive: true });
 fineMotion.addEventListener('change', hidePointer);
+
+const copyEmail = document.querySelector('[data-copy-email]');
+if (copyEmail && navigator.clipboard?.writeText) {
+  const emailLink = copyEmail.parentElement.querySelector('a');
+  const status = document.querySelector('.copy-status');
+  copyEmail.hidden = false;
+  copyEmail.addEventListener('click', async () => {
+    status.textContent = '';
+    try {
+      await navigator.clipboard.writeText(emailLink.getAttribute('href').slice('mailto:'.length));
+      status.textContent = copyEmail.dataset.success;
+    } catch {
+      status.textContent = copyEmail.dataset.failure;
+    }
+  });
+}
