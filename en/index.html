@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Portrait of Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/portfolio.css?v=6">
+  <link rel="stylesheet" href="../assets/css/portfolio.css?v=7">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -139,6 +139,16 @@
             </div>
             <figcaption>Data flow from the repository</figcaption>
           </figure>
+          <div class="project-note">
+            <h4>Two decisions in the collector</h4>
+            <dl>
+              <dt>Reuse place lookups</dt>
+              <dd>The collector rounds coordinates to two decimal places and stores each result in SQLite. When more alerts come from the same area, it can reuse the place name without making another request.</dd>
+              <dt>Publish events when a place name is unavailable</dt>
+              <dd>Each collection cycle allows up to four new lookups and prioritises higher-scored alerts. If no place name is available, the dashboard keeps the coordinates and shows that the locality is unverified.</dd>
+            </dl>
+            <a href="https://github.com/alex-cortell/Global-status/blob/HEAD/collector/collector.py">Read the Python collector <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
 
         <article class="project project-web" id="nova">
@@ -154,6 +164,30 @@
             <a class="capture" href="../assets/images/nova.webp" aria-label="Open full screenshot of Construcciones Nova"><img src="../assets/images/nova.webp" width="1100" height="620" alt="Construcciones Nova home page in the browser" loading="lazy" decoding="async"></a>
             <figcaption>Flask application home page · Open screenshot ↗</figcaption>
           </figure>
+          <details class="project-note walkthrough">
+            <summary>View the checkout walkthrough</summary>
+            <p>Screenshots from a local run with a sample basket.</p>
+            <div class="walkthrough-steps">
+              <figure>
+                <a class="capture" href="../assets/images/nova-shop.webp" aria-label="Open full screenshot: Catalogue">
+                  <img src="../assets/images/nova-shop.webp" width="1000" height="563" alt="The service catalogue organised by category" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Catalogue</figcaption>
+              </figure>
+              <figure>
+                <a class="capture" href="../assets/images/nova-carrito.webp" aria-label="Open full screenshot: Basket">
+                  <img src="../assets/images/nova-carrito.webp" width="1000" height="563" alt="Basket with a bathroom renovation as a sample item" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Basket</figcaption>
+              </figure>
+              <figure>
+                <a class="capture" href="../assets/images/nova-compra.webp" aria-label="Open full screenshot: Checkout">
+                  <img src="../assets/images/nova-compra.webp" width="1000" height="563" alt="Checkout form and sample order summary" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Checkout</figcaption>
+              </figure>
+            </div>
+          </details>
         </article>
 
         <article class="project project-game" id="deadzone">
@@ -232,7 +266,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 id="contact-title">Contact</h2>
-        <p>Email me about a project or a job opportunity.</p>
+        <p>Email me if you’re looking for someone to work on a web development, networking or IT systems project.</p>
         <div class="actions">
           <a class="action" href="mailto:alexcortell45@gmail.com">alexcortell45@gmail.com <span aria-hidden="true">↗</span></a>
           <a class="action" href="https://github.com/alex-cortell">GitHub <span aria-hidden="true">↗</span></a>

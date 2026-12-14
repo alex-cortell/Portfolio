@@ -169,3 +169,35 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.75rem); }
   .action:hover { border-bottom-color: #6e6e6e; }
   .action:hover::after { transform: scaleX(1); }
 }
+
+.project-note {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--line);
+  padding-top: 1.15rem;
+}
+
+.project-note h4, .walkthrough summary {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+.project-note dl {
+  margin: .85rem 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: .75rem 1.4rem;
+  max-width: 62rem;
+}
+
+.project-note dt { font-weight: 650; }
+.project-note dd { margin: 0; color: #ccc; }
+.walkthrough summary { cursor: pointer; min-height: 2.75rem; }
+.walkthrough p { color: #ccc; margin-bottom: 1rem; }
+.walkthrough-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+.walkthrough-steps img { border: 1px solid var(--line); filter: grayscale(1); }
+
+@media (max-width: 47rem) {
+  .project-note dl, .walkthrough-steps { grid-template-columns: 1fr; }
+  .project-note dd + dt { margin-top: .5rem; }
+}

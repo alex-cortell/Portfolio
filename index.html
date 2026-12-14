@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Retrato de Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=6">
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=7">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -139,6 +139,16 @@
             </div>
             <figcaption>Flujo de datos del repositorio</figcaption>
           </figure>
+          <div class="project-note">
+            <h4>Dos decisiones del recolector</h4>
+            <dl>
+              <dt>Reutilizar las búsquedas de localidad</dt>
+              <dd>El recolector redondea las coordenadas a dos decimales y guarda cada resultado en SQLite. Si llegan más avisos de la misma zona, puede recuperar la localidad sin volver a consultarla.</dd>
+              <dt>Publicar el evento aunque falte la localidad</dt>
+              <dd>Cada ciclo admite hasta cuatro consultas nuevas y prioriza los avisos con mayor puntuación. Si no se consigue un nombre de localidad, la ficha conserva las coordenadas y avisa de que la localidad no está verificada.</dd>
+            </dl>
+            <a href="https://github.com/alex-cortell/Global-status/blob/HEAD/collector/collector.py">Ver el recolector en Python <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
 
         <article class="project project-web" id="nova">
@@ -154,6 +164,30 @@
             <a class="capture" href="assets/images/nova.webp" aria-label="Ampliar captura de Construcciones Nova"><img src="assets/images/nova.webp" width="1100" height="620" alt="Portada de Construcciones Nova en el navegador" loading="lazy" decoding="async"></a>
             <figcaption>Portada de la aplicación Flask · Abrir captura ↗</figcaption>
           </figure>
+          <details class="project-note walkthrough">
+            <summary>Ver recorrido de compra</summary>
+            <p>Capturas de la aplicación en local con un carrito de ejemplo.</p>
+            <div class="walkthrough-steps">
+              <figure>
+                <a class="capture" href="assets/images/nova-shop.webp" aria-label="Ampliar captura: Catálogo">
+                  <img src="assets/images/nova-shop.webp" width="1000" height="563" alt="El catálogo de servicios agrupados por categoría" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Catálogo</figcaption>
+              </figure>
+              <figure>
+                <a class="capture" href="assets/images/nova-carrito.webp" aria-label="Ampliar captura: Carrito">
+                  <img src="assets/images/nova-carrito.webp" width="1000" height="563" alt="Carrito con una reforma de baño como artículo de ejemplo" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Carrito</figcaption>
+              </figure>
+              <figure>
+                <a class="capture" href="assets/images/nova-compra.webp" aria-label="Ampliar captura: Finalizar compra">
+                  <img src="assets/images/nova-compra.webp" width="1000" height="563" alt="Formulario de compra y resumen del pedido de ejemplo" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Finalizar compra</figcaption>
+              </figure>
+            </div>
+          </details>
         </article>
 
         <article class="project project-game" id="deadzone">
@@ -232,7 +266,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 id="contact-title">Contacto</h2>
-        <p>Para hablar de un proyecto o de una oportunidad de trabajo, escríbeme por correo.</p>
+        <p>Si buscas a alguien para un proyecto de desarrollo web, redes o sistemas, puedes escribirme por correo.</p>
         <div class="actions">
           <a class="action" href="mailto:alexcortell45@gmail.com">alexcortell45@gmail.com <span aria-hidden="true">↗</span></a>
           <a class="action" href="https://github.com/alex-cortell">GitHub <span aria-hidden="true">↗</span></a>
