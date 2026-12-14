@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alex Cortell · Desarrollador web en Valencia</title>
   <meta name="description" content="Portfolio de Alex Cortell, desarrollador web en Valencia. Proyectos de Python y Flask, monitorización con Docker y Grafana, y desarrollo de videojuegos con Godot.">
-  <meta name="theme-color" content="#f5f4ed">
+  <meta name="theme-color" content="#f4f3ef">
   <link rel="canonical" href="https://alex-cortell.github.io/Portfolio/">
   <link rel="alternate" hreflang="es" href="https://alex-cortell.github.io/Portfolio/">
   <link rel="alternate" hreflang="en" href="https://alex-cortell.github.io/Portfolio/en/">
@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Retrato de Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=2">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,7 +73,7 @@
   <a class="skip" href="#main">Saltar al contenido</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#top"><span class="monogram" aria-hidden="true">AC</span>Alex Cortell</a>
+      <a class="brand" href="#top">Alex Cortell</a>
       <nav class="nav" aria-label="Principal">
         <a href="#work">Proyectos</a>
         <a href="#about">Sobre mí</a>
@@ -92,7 +92,7 @@
         <p class="kicker location">Valencia, España</p>
         <h1 id="name">Alex Cortell</h1>
         <p class="role">Desarrollo web y sistemas informáticos</p>
-        <p class="intro">Desarrollo aplicaciones web y monto los servicios que las hacen funcionar. Aquí reúno proyectos propios de desarrollo full stack, monitorización y videojuegos.</p>
+        <p class="intro">Trabajo con Flask para desarrollar aplicaciones web y con Docker para desplegar servicios. También hago prototipos de videojuegos en Godot.</p>
         <div class="actions">
           <a class="action primary" href="#work">Ver proyectos <span aria-hidden="true">↓</span></a>
           <a class="action" href="documents/alexcv.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
@@ -110,12 +110,12 @@
           <a href="https://github.com/alex-cortell">Perfil en GitHub <span aria-hidden="true">↗</span></a>
         </div>
 
-        <article class="project">
+        <article class="project project-systems">
           <div class="project-copy">
             <p class="kicker">Infraestructura y datos</p>
             <h3>Estado Global</h3>
             <p>Panel de seguimiento de terremotos, tsunamis y otras alertas geolocalizadas. Un recolector en Python consulta fuentes públicas como USGS y GDACS, publica los eventos por MQTT y alimenta un mapa en Grafana a través de Telegraf e InfluxDB.</p>
-            <ul class="tags"><li>Python</li><li>Docker Compose</li><li>Mosquitto</li><li>Telegraf</li><li>InfluxDB</li><li>Grafana</li></ul>
+            <p class="stack">Python · Docker Compose · Mosquitto · Telegraf · InfluxDB · Grafana</p>
             <div class="project-links"><a href="https://github.com/alex-cortell/Global-status">Código en GitHub <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure>
@@ -131,12 +131,12 @@
           </figure>
         </article>
 
-        <article class="project">
+        <article class="project project-web">
           <div class="project-copy">
             <p class="kicker">Desarrollo full stack</p>
             <h3>Construcciones Nova</h3>
             <p>Web corporativa y tienda de demostración en Flask. El catálogo por categorías lleva a fichas, carrito y registro de pedidos en SQLite. También incluye cuentas de usuario, reseñas y solicitudes de presupuesto. Los pedidos de prueba no realizan cargos.</p>
-            <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>SQLAlchemy</li><li>HTML</li><li>CSS</li></ul>
+            <p class="stack">Python · Flask · SQLite · SQLAlchemy · HTML · CSS</p>
             <div class="project-links"><a href="https://github.com/alex-cortell/Construcciones-nova-Flask">Código en GitHub <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure class="project-shot">
@@ -145,12 +145,12 @@
           </figure>
         </article>
 
-        <article class="project">
+        <article class="project project-game">
           <div class="project-copy">
             <p class="kicker">Desarrollo de videojuegos</p>
             <h3>Deadzone: Last Stand</h3>
             <p>Prototipo 3D en desarrollo con un lobby jugable y partidas de prueba con bots. Incluye una sala multijugador experimental que sincroniza la partida y valida el inventario en el servidor.</p>
-            <ul class="tags"><li>Godot</li><li>GDScript</li><li>ENet</li><li>SQLite</li></ul>
+            <p class="stack">Godot · GDScript · ENet · SQLite</p>
             <div class="project-links"><a href="https://github.com/alex-cortell/deadzone-last-stand">Repositorio privado <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure class="project-shot">
@@ -164,8 +164,7 @@
     <section class="wrap about" id="about" aria-labelledby="about-title">
       <div>
         <h2 id="about-title">Sobre mí</h2>
-        <p>Mi formación en Sistemas Microinformáticos y Redes (SMR) me dio una base en sistemas, redes y virtualización. En mis proyectos trabajo tanto en la interfaz y la lógica de la aplicación como en su despliegue.</p>
-        <p>Me interesa especialmente cómo viaja un dato, desde que llega a un servicio hasta que alguien lo consulta en una pantalla.</p>
+        <p>Mi formación en Sistemas Microinformáticos y Redes (SMR) es la base de mi trabajo con Linux, Windows Server, redes y máquinas virtuales. Estado Global me sirvió para juntar esa parte de sistemas con Python y poner en marcha varios servicios que intercambian datos.</p>
       </div>
       <ul class="skills" id="skills">
         <li><h3>Programación y web</h3><p>Python, Java, JavaScript, HTML, CSS, Flask, Git, GitHub</p></li>
@@ -178,7 +177,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 id="contact-title">Contacto</h2>
-        <p>Si quieres hablar de algún proyecto o de una oportunidad de trabajo, puedes escribirme por correo.</p>
+        <p>Para hablar de un proyecto o de una oportunidad de trabajo, escríbeme por correo.</p>
         <div class="actions">
           <a class="action" href="mailto:alexcortell45@gmail.com">alexcortell45@gmail.com <span aria-hidden="true">↗</span></a>
           <a class="action" href="https://github.com/alex-cortell">GitHub <span aria-hidden="true">↗</span></a>

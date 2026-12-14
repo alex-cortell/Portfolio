@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alex Cortell · Web Developer in Valencia, Spain</title>
   <meta name="description" content="Portfolio of Alex Cortell, a web developer in Valencia, Spain. Explore Python and Flask, monitoring with Docker and Grafana, and game development with Godot.">
-  <meta name="theme-color" content="#f5f4ed">
+  <meta name="theme-color" content="#f4f3ef">
   <link rel="canonical" href="https://alex-cortell.github.io/Portfolio/en/">
   <link rel="alternate" hreflang="es" href="https://alex-cortell.github.io/Portfolio/">
   <link rel="alternate" hreflang="en" href="https://alex-cortell.github.io/Portfolio/en/">
@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Portrait of Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/portfolio.css">
+  <link rel="stylesheet" href="../assets/css/portfolio.css?v=2">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,7 +73,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#top"><span class="monogram" aria-hidden="true">AC</span>Alex Cortell</a>
+      <a class="brand" href="#top">Alex Cortell</a>
       <nav class="nav" aria-label="Main">
         <a href="#work">Projects</a>
         <a href="#about">About</a>
@@ -92,7 +92,7 @@
         <p class="kicker location">Valencia, Spain</p>
         <h1 id="name">Alex Cortell</h1>
         <p class="role">Web development and IT systems</p>
-        <p class="intro">I build web applications and set up the services that run them. This is a selection of my own projects in full-stack development, monitoring and games.</p>
+        <p class="intro">I use Flask to build web applications and Docker to run services. I also prototype games in Godot.</p>
         <div class="actions">
           <a class="action primary" href="#work">View projects <span aria-hidden="true">↓</span></a>
           <a class="action" href="../documents/alexcv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
@@ -110,12 +110,12 @@
           <a href="https://github.com/alex-cortell">GitHub profile <span aria-hidden="true">↗</span></a>
         </div>
 
-        <article class="project">
+        <article class="project project-systems">
           <div class="project-copy">
             <p class="kicker">Infrastructure &amp; data</p>
             <h3>Estado Global</h3>
             <p>A dashboard for earthquakes, tsunamis and other geolocated alerts. A Python collector reads public feeds such as USGS and GDACS, publishes events over MQTT and feeds a Grafana map through Telegraf and InfluxDB.</p>
-            <ul class="tags"><li>Python</li><li>Docker Compose</li><li>Mosquitto</li><li>Telegraf</li><li>InfluxDB</li><li>Grafana</li></ul>
+            <p class="stack">Python · Docker Compose · Mosquitto · Telegraf · InfluxDB · Grafana</p>
             <div class="project-links"><a href="https://github.com/alex-cortell/Global-status">Source on GitHub <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure>
@@ -131,12 +131,12 @@
           </figure>
         </article>
 
-        <article class="project">
+        <article class="project project-web">
           <div class="project-copy">
             <p class="kicker">Full-stack development</p>
             <h3>Construcciones Nova</h3>
             <p>A company website and demo shop built with Flask. The catalogue leads to product pages, a basket and orders stored in SQLite. It also includes user accounts, reviews and quote requests. Test orders never charge customers.</p>
-            <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>SQLAlchemy</li><li>HTML</li><li>CSS</li></ul>
+            <p class="stack">Python · Flask · SQLite · SQLAlchemy · HTML · CSS</p>
             <div class="project-links"><a href="https://github.com/alex-cortell/Construcciones-nova-Flask">Source on GitHub <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure class="project-shot">
@@ -145,12 +145,12 @@
           </figure>
         </article>
 
-        <article class="project">
+        <article class="project project-game">
           <div class="project-copy">
             <p class="kicker">Game development</p>
             <h3>Deadzone: Last Stand</h3>
             <p>An early 3D prototype with a playable lobby and test matches with bots. An experimental multiplayer room synchronises the match and validates inventory actions on the server.</p>
-            <ul class="tags"><li>Godot</li><li>GDScript</li><li>ENet</li><li>SQLite</li></ul>
+            <p class="stack">Godot · GDScript · ENet · SQLite</p>
             <div class="project-links"><a href="https://github.com/alex-cortell/deadzone-last-stand">Private repository <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure class="project-shot">
@@ -164,8 +164,7 @@
     <section class="wrap about" id="about" aria-labelledby="about-title">
       <div>
         <h2 id="about-title">About me</h2>
-        <p>My training in Computer Systems and Networks (SMR) gave me a grounding in systems, networking and virtualisation. In my own projects I work across interfaces, application logic and deployment.</p>
-        <p>I’m particularly interested in how data moves from the moment a service receives it to the moment someone sees it on screen.</p>
+        <p>My training in Computer Systems and Networks (SMR) gave me a grounding in Linux, Windows Server, networking and virtual machines. With Estado Global, I used Python alongside that systems work to run several services that pass data between them.</p>
       </div>
       <ul class="skills" id="skills">
         <li><h3>Programming &amp; web</h3><p>Python, Java, JavaScript, HTML, CSS, Flask, Git, GitHub</p></li>
@@ -178,7 +177,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 id="contact-title">Contact</h2>
-        <p>If you’d like to discuss a project or a job opportunity, you can reach me by email.</p>
+        <p>Email me about a project or a job opportunity.</p>
         <div class="actions">
           <a class="action" href="mailto:alexcortell45@gmail.com">alexcortell45@gmail.com <span aria-hidden="true">↗</span></a>
           <a class="action" href="https://github.com/alex-cortell">GitHub <span aria-hidden="true">↗</span></a>
