@@ -36,7 +36,7 @@ header { position: sticky; inset-block-start: 0; z-index: 2; background: var(--b
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, 32%); grid-template-areas: "name portrait" "details portrait"; gap: 1.75rem clamp(1.75rem, 6vw, 6.5rem); align-items: end; padding-block: clamp(2.4rem, 6vw, 6rem) clamp(2.5rem, 7vw, 7.5rem); }
 .hero-name { grid-area: name; }
 .hero-details { grid-area: details; align-self: start; border-top: 1px solid var(--line); padding-top: 1rem; }
-.kicker, .stack, figcaption, .footer-note, .project-index span, .project-number, .markup { font: .78rem/1.6 var(--mono); }
+.kicker, .stack, figcaption, .footer-note, .project-index span, .project-number { font: .78rem/1.6 var(--mono); }
 .kicker { text-transform: uppercase; letter-spacing: .075em; color: var(--muted); }
 .location { margin-bottom: clamp(.85rem, 2.4vw, 2.7rem); display: flex; align-items: center; gap: .8rem; }
 .location::before { content: ""; width: 1.65rem; height: 1px; background: currentColor; }
@@ -81,21 +81,14 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.75rem); }
 .pipeline li:last-child { border-bottom: 1px solid var(--line); }
 .pipeline span { color: var(--muted); }
 
-.language-section { padding-block: clamp(3rem, 7vw, 7rem); border-bottom: 1px solid var(--line); }
-.language-section h2 { font-size: clamp(2.45rem, 6vw, 5.6rem); max-width: 14ch; }
-.language-list { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem 1.2rem; list-style: none; padding: 1rem 0; margin-top: 1.5rem; border-block: 1px solid var(--line); }
-.language-list li { font-size: clamp(1.2rem, 3.1vw, 2.5rem); letter-spacing: -.045em; }
-@media (min-width: 48rem) {
-  .language-list li + li::before { content: "·"; margin-right: 1.2rem; color: var(--muted); }
-}
-.markup { color: var(--muted); margin-top: .85rem; }
-.markup strong { color: var(--ink); margin-right: .55rem; }
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 8vw, 8rem); padding-block: clamp(3rem, 7vw, 7rem); }
 .about h2 { margin-bottom: 1.1rem; }
 .about p, .contact p { color: #c5c5c5; }
-.skills { list-style: none; padding: 0; }
-.skills li { border-top: 1px solid var(--line); padding-block: .85rem; }
+.skills > div { border-top: 1px solid var(--line); padding-block: .9rem; }
 .skills h3 { font: 650 1rem/1.5 system-ui, sans-serif; letter-spacing: 0; }
+.tech-list { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; list-style: none; padding: 0; margin-top: .65rem; }
+.tech-list li { display: inline-flex; align-items: center; gap: .5rem; color: #d3d3d3; font-size: .875rem; }
+.tech-list svg { flex: 0 0 20px; color: var(--ink); fill: currentColor; }
 .contact { background: var(--surface); border-block: 1px solid var(--line); padding-block: clamp(2.85rem, 7vw, 6.25rem); }
 .contact h2 { margin-bottom: .85rem; }
 .contact .action { overflow-wrap: anywhere; }

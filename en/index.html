@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Portrait of Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/css/portfolio.css?v=5">
+  <link rel="stylesheet" href="../assets/css/portfolio.css?v=6">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,7 +77,6 @@
       <a class="brand" href="#top" aria-label="AC Alex Cortell"><span aria-hidden="true">AC</span></a>
       <nav class="nav" aria-label="Main">
         <a href="#work">Projects</a>
-        <a href="#languages">Languages</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -174,31 +173,60 @@
       </div>
     </section>
 
-    <section class="wrap language-section" id="languages" aria-labelledby="languages-title">
-      <h2 id="languages-title">Programming languages</h2>
-      <ul class="language-list">
-        <li>Python</li>
-        <li>Java</li>
-        <li>JavaScript</li>
-        <li>PHP</li>
-        <li>SQL</li>
-        <li>GDScript</li>
-        <li>Luau</li>
-      </ul>
-      <p class="markup"><strong>Markup and styling</strong> HTML · CSS</p>
-    </section>
-
     <section class="wrap about" id="about" aria-labelledby="about-title">
       <div>
         <h2 id="about-title">About me</h2>
         <p>My training in Computer Systems and Networks (SMR) gave me a grounding in Linux, Windows Server, networking and virtual machines. With Estado Global, I used Python alongside that systems work to run several services that pass data between them.</p>
       </div>
-      <ul class="skills" id="skills">
-        <li><h3>Development tools</h3><p>Flask, Git, GitHub</p></li>
-        <li><h3>Systems &amp; networking</h3><p>Linux, Windows Server, DNS, DHCP, Docker, Docker Compose, VirtualBox</p></li>
-        <li><h3>Data &amp; monitoring</h3><p>SQLite, MySQL, MariaDB, InfluxDB, MQTT, Grafana</p></li>
-        <li><h3>Game development</h3><p>Godot, GDScript, Roblox Studio, Luau</p></li>
-      </ul>
+      <div class="skills" id="skills">
+        <div>
+          <h3>Programming and web</h3>
+          <ul class="tech-list">
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#python"></use></svg>Python</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#java"></use></svg>Java</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#javascript"></use></svg>JavaScript</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#php"></use></svg>PHP</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#sql"></use></svg>SQL</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#html"></use></svg>HTML</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#css"></use></svg>CSS</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#flask"></use></svg>Flask</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#git"></use></svg>Git</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#github"></use></svg>GitHub</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Systems and networks</h3>
+          <ul class="tech-list">
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#linux"></use></svg>Linux</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#windows-server"></use></svg>Windows Server</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#dns"></use></svg>DNS</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#dhcp"></use></svg>DHCP</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#docker"></use></svg>Docker</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#docker-compose"></use></svg>Docker Compose</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#virtualbox"></use></svg>VirtualBox</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Data and monitoring</h3>
+          <ul class="tech-list">
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#sqlite"></use></svg>SQLite</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#mysql"></use></svg>MySQL</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#mariadb"></use></svg>MariaDB</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#influxdb"></use></svg>InfluxDB</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#mqtt"></use></svg>MQTT</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#grafana"></use></svg>Grafana</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Game development</h3>
+          <ul class="tech-list">
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#godot"></use></svg>Godot</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#godot"></use></svg>GDScript</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#roblox"></use></svg>Roblox Studio</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="../assets/icons/technologies.svg#luau"></use></svg>Luau</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
