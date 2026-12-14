@@ -2,7 +2,7 @@
 
 [Español](https://alex-cortell.github.io/Portfolio/) · [English](https://alex-cortell.github.io/Portfolio/en/)
 
-Portfolio estático en HTML y CSS, sin dependencias de ejecución ni proceso de compilación.
+Portfolio estático en HTML, CSS y JavaScript nativo, sin dependencias de ejecución ni proceso de compilación.
 
 ## Vista previa local
 
@@ -12,7 +12,7 @@ Desde la raíz del repositorio:
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Abre [la versión en español](http://127.0.0.1:8000/) o [la versión en inglés](http://127.0.0.1:8000/en/). Si cambias un proyecto, revisa su ficha en `index.html` y `en/index.html`. Ambas páginas usan `assets/css/portfolio.css`. El CV se sirve desde `documents/alexcv.pdf`.
+Abre [la versión en español](http://127.0.0.1:8000/) o [la versión en inglés](http://127.0.0.1:8000/en/). Si cambias un proyecto, revisa su ficha en `index.html` y `en/index.html`. Ambas páginas usan `assets/css/portfolio.css`. El CV se sirve desde `documents/alexcv.pdf`. El contenido y los enlaces funcionan sin JavaScript. `assets/js/portfolio.js` añade el progreso de lectura, la sección activa y la detección de capturas visibles. Las transiciones respetan la preferencia del sistema para reducir el movimiento.
 
 ## Publicación e indexación
 
