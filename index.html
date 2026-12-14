@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alex Cortell · Desarrollador web en Valencia</title>
   <meta name="description" content="Portfolio de Alex Cortell, desarrollador web en Valencia. Proyectos de Python y Flask, monitorización con Docker y Grafana, y desarrollo de videojuegos con Godot.">
-  <meta name="theme-color" content="#f4f3ef">
+  <meta name="theme-color" content="#0c0c0c">
   <link rel="canonical" href="https://alex-cortell.github.io/Portfolio/">
   <link rel="alternate" hreflang="es" href="https://alex-cortell.github.io/Portfolio/">
   <link rel="alternate" hreflang="en" href="https://alex-cortell.github.io/Portfolio/en/">
@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Retrato de Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=3">
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=4">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,7 +73,7 @@
   <a class="skip" href="#main">Saltar al contenido</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#top">Alex Cortell</a>
+      <a class="brand" href="#top" aria-label="Alex Cortell"><span aria-hidden="true">A</span><span aria-hidden="true">C</span></a>
       <nav class="nav" aria-label="Principal">
         <a href="#work">Proyectos</a>
         <a href="#languages">Lenguajes</a>
@@ -89,12 +89,14 @@
 
   <main id="main">
     <section class="wrap hero" aria-labelledby="name">
-      <div>
+      <div class="hero-name">
         <p class="kicker location">Valencia, España</p>
-        <h1 id="name">Alex Cortell</h1>
+        <h1 id="name">Alex <span>Cortell</span></h1>
+      </div>
+      <div class="hero-details">
         <p class="role">Desarrollo web y sistemas informáticos</p>
         <div class="actions">
-          <a class="action primary" href="#work">Ver proyectos <span aria-hidden="true">↓</span></a>
+          <a class="action" href="#work">Ver proyectos <span aria-hidden="true">↓</span></a>
           <a class="action" href="documents/alexcv.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
         </div>
       </div>
@@ -110,7 +112,14 @@
           <a href="https://github.com/alex-cortell">Perfil en GitHub <span aria-hidden="true">↗</span></a>
         </div>
 
-        <article class="project project-systems">
+        <nav class="project-index" aria-label="Índice de proyectos">
+          <a href="#estado-global"><span aria-hidden="true">01</span>Estado Global</a>
+          <a href="#nova"><span aria-hidden="true">02</span>Construcciones Nova</a>
+          <a href="#deadzone"><span aria-hidden="true">03</span>Deadzone: Last Stand</a>
+        </nav>
+
+        <article class="project project-systems" id="estado-global">
+          <span class="project-number" aria-hidden="true">01</span>
           <div class="project-copy">
             <p class="kicker">Infraestructura y datos</p>
             <h3>Estado Global</h3>
@@ -131,7 +140,8 @@
           </figure>
         </article>
 
-        <article class="project project-web">
+        <article class="project project-web" id="nova">
+          <span class="project-number" aria-hidden="true">02</span>
           <div class="project-copy">
             <p class="kicker">Desarrollo full stack</p>
             <h3>Construcciones Nova</h3>
@@ -145,7 +155,8 @@
           </figure>
         </article>
 
-        <article class="project project-game">
+        <article class="project project-game" id="deadzone">
+          <span class="project-number" aria-hidden="true">03</span>
           <div class="project-copy">
             <p class="kicker">Desarrollo de videojuegos</p>
             <h3>Deadzone: Last Stand</h3>
@@ -162,14 +173,17 @@
     </section>
 
     <section class="wrap language-section" id="languages" aria-labelledby="languages-title">
-        <div>
-          <h2 id="languages-title">Lenguajes de programación</h2>
-          <p>Python, Java, JavaScript, PHP, SQL, GDScript y Luau.</p>
-        </div>
-        <div>
-          <h3>Marcado y estilos</h3>
-          <p>HTML y CSS.</p>
-        </div>
+      <h2 id="languages-title">Lenguajes de programación</h2>
+      <ul class="language-list">
+        <li>Python</li>
+        <li>Java</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+        <li>SQL</li>
+        <li>GDScript</li>
+        <li>Luau</li>
+      </ul>
+      <p class="markup"><strong>Marcado y estilos</strong> HTML · CSS</p>
     </section>
 
     <section class="wrap about" id="about" aria-labelledby="about-title">
