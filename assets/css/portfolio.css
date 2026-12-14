@@ -73,7 +73,7 @@ h2 { font-size: clamp(2.65rem, 6.5vw, 6.2rem); }
 .project-number { position: absolute; top: 1.1rem; left: 0; display: flex; align-items: center; gap: .55rem; }
 .project-number::after { content: ""; width: 1.5rem; height: 1px; background: currentColor; }
 .project-web { grid-template-columns: minmax(0, 1.32fr) minmax(0, .68fr); }
-.project-web figure { grid-column: 1; grid-row: 1; }
+.project-web > .project-shot { grid-column: 1; grid-row: 1; }
 .project-web .project-copy { grid-column: 2; grid-row: 1; }
 .project-game { grid-template-columns: 1fr; gap: 1.8rem; }
 .project-game .project-copy { max-width: 45rem; }
@@ -115,7 +115,7 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.75rem); }
   .hero .actions { flex-direction: column; align-items: start; margin-top: .35rem; }
   .portrait { min-height: 11rem; }
   .project, .about { grid-template-columns: 1fr; }
-  .project-web .project-copy, .project-web figure { grid-area: auto; }
+  .project-web .project-copy, .project-web > .project-shot { grid-area: auto; }
 }
 
 @media (max-width: 24rem) {
