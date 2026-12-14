@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://alex-cortell.github.io/Portfolio/assets/images/alex-portfolio.jpg">
   <meta name="twitter:image:alt" content="Retrato de Alex Cortell">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=8">
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=9">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,7 +68,7 @@
   }
 }
   </script>
-  <script src="assets/js/portfolio.js?v=8" defer></script>
+  <script src="assets/js/portfolio.js?v=9" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Saltar al contenido</a>
@@ -113,11 +113,27 @@
           <a href="https://github.com/alex-cortell">Perfil en GitHub <span aria-hidden="true">↗</span></a>
         </div>
 
-        <nav class="project-index" aria-label="Índice de proyectos">
-          <a href="#estado-global"><span aria-hidden="true">01</span>Estado Global</a>
-          <a href="#nova"><span aria-hidden="true">02</span>Construcciones Nova</a>
-          <a href="#deadzone"><span aria-hidden="true">03</span>Deadzone: Last Stand</a>
-        </nav>
+        <div class="exhibition">
+          <div class="exhibition-stage">
+            <div class="exhibition-guide"><span>Explorar proyectos</span><span class="exhibition-meter" aria-hidden="true"></span><a href="#estado-global">Ver fichas <span aria-hidden="true">↓</span></a></div>
+            <nav class="exhibition-track" aria-label="Exposición de proyectos">
+              <a class="exhibit-card exhibit-system" href="#estado-global">
+                <div class="exhibit-media" aria-hidden="true">
+                  <div class="signal-route"><span>USGS</span><span>MQTT</span><span>InfluxDB</span><span>Grafana</span></div>
+                </div>
+                <span class="exhibit-label"><span aria-hidden="true">01</span>Estado Global <span aria-hidden="true">↗</span></span>
+              </a>
+              <a class="exhibit-card exhibit-web" href="#nova">
+                <div class="exhibit-media"><img src="assets/images/nova.webp" width="1100" height="620" alt="" loading="lazy" decoding="async"></div>
+                <span class="exhibit-label"><span aria-hidden="true">02</span>Construcciones Nova <span aria-hidden="true">↗</span></span>
+              </a>
+              <a class="exhibit-card exhibit-game" href="#deadzone">
+                <div class="exhibit-media"><img src="assets/images/deadzone.webp" width="1100" height="619" alt="" loading="lazy" decoding="async"></div>
+                <span class="exhibit-label"><span aria-hidden="true">03</span>Deadzone: Last Stand <span aria-hidden="true">↗</span></span>
+              </a>
+            </nav>
+          </div>
+        </div>
 
         <article class="project project-systems" id="estado-global">
           <span class="project-number" aria-hidden="true">01</span>
@@ -281,5 +297,6 @@
       <a class="action" href="#top">Volver arriba <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+  <div class="pointer-ring" aria-hidden="true"></div>
 </body>
 </html>
