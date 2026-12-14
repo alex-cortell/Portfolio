@@ -40,7 +40,6 @@ header { border-bottom: 1px solid var(--line); }
 h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: .98; letter-spacing: -.055em; }
 h1 { margin-block: .12em .2em; font-size: clamp(3.55rem, 9.3vw, 8.6rem); }
 .role { font-size: clamp(1.05rem, 2.4vw, 1.5rem); font-weight: 650; }
-.intro { max-width: 48ch; margin-top: .75rem; color: var(--muted); font-size: 1.06rem; }
 .actions { margin-top: 1.75rem; gap: .75rem 1.4rem; }
 .action { display: inline-flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.85rem; font-weight: 650; }
 .primary { padding: .65rem 1rem; color: var(--paper); background: var(--ink); text-decoration: none; transition: background .2s, color .2s; }
@@ -74,6 +73,10 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.25rem); }
 .pipeline li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .55rem; padding: .6rem 0; border-top: 1px solid #a3a29d; }
 .pipeline li:last-child { border-bottom: 1px solid #a3a29d; }
 .pipeline span { color: #434340; }
+.language-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.5rem clamp(2rem, 8vw, 8rem); align-items: end; padding-block: clamp(2.5rem, 5vw, 4.5rem); border-bottom: 1px solid var(--line); }
+.language-section h2 { font-size: clamp(2.35rem, 4.6vw, 4rem); }
+.language-section h3 { font: 670 1rem/1.5 system-ui, sans-serif; letter-spacing: 0; }
+.language-section p { margin-top: .65rem; }
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2rem clamp(2rem, 8vw, 8rem); padding-block: clamp(3rem, 7vw, 6.5rem); }
 .about h2 { margin-bottom: 1.2rem; }
 .skills { list-style: none; padding: 0; }
@@ -96,7 +99,7 @@ footer { border-top: 1px solid var(--line); }
   .wrap { width: calc(100% - 2rem); }
   .bar { grid-template-columns: 1fr auto; gap: 0 1rem; padding-top: .55rem; }
   .nav { grid-column: 1 / -1; grid-row: 2; column-gap: 1.25rem; }
-  .hero, .project, .about { grid-template-columns: 1fr; }
+  .hero, .project, .about, .language-section { grid-template-columns: 1fr; }
   .project-web .project-copy, .project-web figure { grid-area: auto; }
   .portrait { margin-left: 0; width: min(75%, 18rem); }
   .hero { padding-block: 2.65rem; }
