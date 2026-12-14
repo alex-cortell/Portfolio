@@ -57,3 +57,19 @@ if ('IntersectionObserver' in window) {
 
   document.querySelectorAll('.pipeline, .project-shot img').forEach(element => reveal.observe(element));
 }
+
+const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+
+if (motion.matches && window.scrollY < window.innerHeight && !location.hash) {
+  let index = 0;
+  document.querySelectorAll('.headline-line').forEach(line => {
+    const letters = Array.from(line.textContent, character => {
+      const letter = document.createElement('i');
+      letter.textContent = character;
+      letter.style.setProperty('--letter', index++);
+      return letter;
+    });
+    line.setAttribute('aria-hidden', 'true');
+    line.replaceChildren(...letters);
+  });
+}

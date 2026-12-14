@@ -42,7 +42,20 @@ header { position: sticky; inset-block-start: 0; z-index: 2; background: var(--b
 .location::before { content: ""; width: 1.65rem; height: 1px; background: currentColor; }
 h1, h2, h3 { font-weight: 610; line-height: .96; letter-spacing: -.066em; }
 h1 { font-size: clamp(4.25rem, 12.35vw, 12.75rem); }
-h1 span { display: block; color: #bfbfbf; }
+.headline-line { display: block; }
+.headline-line:last-child { color: #bfbfbf; }
+.headline-line i { display: inline-block; font-style: normal; }
+.hero-name { isolation: isolate; position: relative; }
+.hero-name::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -1rem 0;
+  background: url("../images/grain.svg") repeat;
+  opacity: .14;
+  pointer-events: none;
+}
+
 .role { font-size: clamp(1rem, 2vw, 1.35rem); }
 .actions { margin-top: .9rem; gap: .2rem 1.4rem; }
 .action { display: inline-flex; align-items: center; justify-content: space-between; gap: .6rem; min-height: 2.75rem; font-weight: 610; }
@@ -101,7 +114,7 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.75rem); }
   .nav { grid-column: 1 / -1; grid-row: 2; }
   .hero { grid-template-columns: minmax(0, 1fr) minmax(0, .72fr); grid-template-areas: "name name" "details portrait"; gap: 1.1rem 1rem; }
   h1 { font-size: clamp(4.15rem, 16vw, 8rem); }
-  h1 span { display: inline; }
+  .headline-line { display: inline-block; }
   .hero-details { padding-top: .75rem; }
   .hero .actions { flex-direction: column; align-items: start; margin-top: .35rem; }
   .portrait { min-height: 11rem; }
@@ -111,7 +124,7 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.75rem); }
 
 @media (max-width: 24rem) {
   :root { scroll-padding-top: 8rem; }
-  h1 span { display: block; }
+  .headline-line { display: block; }
   .project-index { gap: 0 1rem; }
 }
 
@@ -123,8 +136,10 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.75rem); }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
-  .hero-name h1 { animation: headline-in .55s cubic-bezier(.2,.7,.2,1) both; }
-  .hero-name h1 span { animation: headline-in .68s cubic-bezier(.2,.7,.2,1) both; }
+  .headline-line { overflow: clip; padding-bottom: .07em; margin-bottom: -.07em; }
+  .headline-line i { animation: letter-in .78s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(var(--letter) * 31ms); }
+  .hero-details { animation: details-in .68s .12s ease-out both; }
+  .location::before { transform-origin: left center; animation: extend-line .7s ease-out both; }
   .portrait { animation: portrait-in .7s ease-out both; }
   .pipeline.in-view { animation: pipeline-in .46s ease-out both; }
   .project-shot img.in-view { animation: preview-in .65s ease-out both; }
@@ -132,8 +147,16 @@ h3 { font-size: clamp(1.9rem, 4vw, 3.75rem); }
   .action:hover span[aria-hidden] { transform: translate(.15rem, -.14rem); }
   .action:active span[aria-hidden] { transform: translateY(.12rem); }
 
-  @keyframes headline-in {
-    from { opacity: .7; transform: translateY(.22em); }
+  @keyframes letter-in {
+    from { opacity: .45; transform: translateY(.9em) rotate(7deg); }
+  }
+
+  @keyframes details-in {
+    from { opacity: .6; transform: translateY(.8rem); }
+  }
+
+  @keyframes extend-line {
+    from { transform: scaleX(.05); }
   }
 
   @keyframes portrait-in {
